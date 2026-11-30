@@ -54,7 +54,7 @@ Daily counts from 12 January 2023 to 21 December 2025: 1,075 calendar days, of w
 | Children in HHS Care | in_hhs | stock | Active HHS care load |
 | Children discharged from HHS Care | discharged | flow | Successful sponsor placements |
 
-Source: <add the source or link here>.
+Source: U.S Department of Health and Human Services.
 
 **Data quality**
 

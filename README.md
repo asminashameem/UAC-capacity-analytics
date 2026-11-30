@@ -8,7 +8,7 @@ A data analytics project on daily operational counts from the U.S. Unaccompanied
 
 | What | Link |
 |---|---|
-| Live Streamlit app | https://<your-app-name>.streamlit.app |
+| Live Streamlit app | https://uac-care-load-analysis.streamlit.app|
 | Power BI report (file) | [powerbi/UAC_Dashboard.pbix](powerbi/UAC_Dashboard.pbix) (open in Power BI Desktop) |
 | Power BI report (PDF preview) | [powerbi/UAC_Dashboard.pdf](powerbi/UAC_Dashboard.pdf) |
 | Research paper | [reports/research_paper.pdf](reports/research_paper.pdf) |

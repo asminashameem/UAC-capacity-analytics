@@ -199,6 +199,5 @@ The code in this repository is released under the MIT License (see `LICENSE`). T
 ## Author
 
 Asmina K T
-
-- LinkedIn: <your link>
-- Email: <your email>
+Unified Mentor
+>

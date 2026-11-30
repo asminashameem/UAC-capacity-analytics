@@ -192,12 +192,8 @@ With the full date range, all periods and monthly granularity, these should matc
 
 Python (pandas, NumPy, matplotlib, seaborn, Plotly, statsmodels), Power BI Desktop, Streamlit, Git and GitHub.
 
-## License and data
-
-The code in this repository is released under the MIT License (see `LICENSE`). The dataset is not covered by that license. See the Data section for its source and terms.
-
 ## Author
 
-Asmina K T
+Asmina K T |
 Unified Mentor
 >
